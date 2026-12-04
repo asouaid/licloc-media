@@ -5,6 +5,6 @@ Référence : banniere-linkedin-anthony.png (bannière du profil).
 - Pastille rouge (#d9312b) en haut à gauche avec la catégorie (ex. « Économie », « Groupe », « Immobilier »), texte blanc.
 - Gros titre blanc en majuscules, 1 mot en rouge #d9312b ; sous-titre gris clair.
 - Graphiques (courbes or / masse monétaire, etc.) : lignes blanches + rouges + dorée (#c9a227) sur fond marine, axes discrets, source en petit.
-- Pied : signature typographique « SICOR GROUPE » (SICOR en blanc gras, petite barre rouge au-dessus, GROUPE espacé dessous) + « Un groupe familial · +33 ans d'expérience ». Pas de logo LICLOC sauf post LICLOC.
-- En attente du fichier officiel du logo SICOR (Anthony) : ne pas recadrer la bannière (icône crayon dessus), utiliser la signature typographique.
+- Pied : LOGO OFFICIEL SICOR GROUPE (fournis par Anthony le 04/12) : `logo-sicor-blanc.png` sur fond marine/foncé, `logo-sicor-couleur.png` (bleu marine + rouge) sur fond blanc/clair ; + « Un groupe familial · +33 ans d'expérience ». Ne jamais déformer ni recolorer le logo. Pas de logo LICLOC sauf post LICLOC.
+- Posture : visuel premium et sobre, style rapport annuel de grand groupe (CBRE, Vinci, Turner & Townsend) : beaucoup d'espace, une seule idée ou un seul graphique, titre court.
 - Jamais de rose. Jamais de chiffre interne du groupe (CA, nombre de transactions, de lots, de clients, marges…).

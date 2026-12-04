@@ -16,7 +16,7 @@ Références : brochure SICOR 2026 (fournie par Anthony le 04/12, non publiée i
 - Beaucoup d'espace, une seule idée par visuel, style rapport annuel de grand groupe (CBRE, Vinci, Turner & Townsend).
 
 ## Logo
-- Pied de visuel : `logo-sicor-blanc.png` (fond transparent) sur fond marine ; `logo-sicor-couleur.png` sur fond clair. Ne jamais déformer ni recolorer. + « sicor.fr » à droite. NE PAS écrire « groupe familial » ni « +33 ans d'expérience » (demande d'Anthony, 04/12). Pas de logo LICLOC sauf post LICLOC.
+- Pied de visuel : `logo-sicor-blanc.png` (fond transparent) sur fond marine ; `logo-sicor-couleur.png` sur fond clair. Ne jamais déformer ni recolorer. Rien d’autre dans le pied (pas de « sicor.fr »). NE PAS écrire « groupe familial » ni « +33 ans d'expérience » (demande d'Anthony, 04/12). Pas de logo LICLOC sauf post LICLOC.
 
 ## Interdits
 - Aucun chiffre interne du groupe (CA, transactions, lots, clients, projets, montants de chantiers, effectifs…), même ceux de la brochure.

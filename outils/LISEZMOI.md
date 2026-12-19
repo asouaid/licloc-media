@@ -4,5 +4,6 @@
 - INTÉRIEUR, variante « peinture » : pipeline-cartoon-v6b-peinture.tgz (accessoires paint, paintr, wall ; murs qui changent de couleur).
 - INTÉRIEUR, variante « animaux » : pipeline-cartoon-v6c-animaux.tgz (accessoires dog, cat ; wh.py = transcription faster-whisper pour repérer les ajouts parasites de Victor).
 - EXTÉRIEUR : pipeline-cartoon-v5-scenes.tgz (ep6.html, SPK='HFM').
+- EXTÉRIEUR, variante « hiver » : pipeline-cartoon-v5b-hiver.tgz (accessoire flake ; décors neige/parc/rue2 inclus).
 - Voix : tts_elevenlabs.py.
 Procédure complète : fichiers du projet Claude LICLOC, `marketing/PROCEDURE-video-du-jour.md`.

@@ -5,5 +5,6 @@
 - INTÉRIEUR, variante « animaux » : pipeline-cartoon-v6c-animaux.tgz (accessoires dog, cat ; wh.py = transcription faster-whisper pour repérer les ajouts parasites de Victor).
 - EXTÉRIEUR : pipeline-cartoon-v5-scenes.tgz (ep6.html, SPK='HFM').
 - EXTÉRIEUR, variante « hiver » : pipeline-cartoon-v5b-hiver.tgz (accessoire flake ; décors neige/parc/rue2 inclus).
+- EXTÉRIEUR, variante « mairie » : pipeline-cartoon-v5c-mairie.tgz (accessoire hall = mairie avec drapeau, décor rue3 sans vendeuse, cadrage Victor remonté et sous-titres 2 lignes max sous les personnages : version à réutiliser).
 - Voix : tts_elevenlabs.py.
 Procédure complète : fichiers du projet Claude LICLOC, `marketing/PROCEDURE-video-du-jour.md`.
